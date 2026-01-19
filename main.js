@@ -10,19 +10,19 @@ document.addEventListener('DOMContentLoaded', () => {
         // Change button state to simulate "processing"
         const originalBtnText = submitBtn.textContent;
         submitBtn.disabled = true;
-        submitBtn.textContent = 'SHREDDING...';
+        submitBtn.textContent = 'IGNORING...';
         submitBtn.style.opacity = '0.7';
 
         // Simulate a delay for the "processing"
         setTimeout(() => {
             // Show the success overlay
             overlay.style.display = 'flex';
-            
+
             // Reset button
             submitBtn.disabled = false;
             submitBtn.textContent = originalBtnText;
             submitBtn.style.opacity = '1';
-            
+
             // Clear the form
             form.reset();
         }, 1500);
